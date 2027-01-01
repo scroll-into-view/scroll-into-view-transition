@@ -66,5 +66,5 @@
   "browserslist": [
     "baseline 2019"
   ],
-  "packageManager": "pnpm@12.21.0"
+  "packageManager": "pnpm@12.31.0"
 }
